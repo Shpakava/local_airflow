@@ -1,0 +1,5 @@
+{
+    "dag_id": "file_a",
+    "schedule": "@daily",
+    "input": "file_a.csv"
+}
